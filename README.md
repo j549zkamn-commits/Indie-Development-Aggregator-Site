@@ -1,2 +1,2 @@
-# Indie-Development-Aggregator-Site
+# 個人開発まとめサイト
 このサイトは個人開発まとめポートフォリオサイトです
